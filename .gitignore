@@ -1,0 +1,3 @@
+# local persisted tasks/runs
+/data/
+dist/
